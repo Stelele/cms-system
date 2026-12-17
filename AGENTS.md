@@ -21,6 +21,11 @@ Then either of these updates it — adjust the path if you cloned it elsewhere:
 Board: https://github.com/Stelele/hivemind — 48 ratified rules, each with an ADR
 recording why and what it costs.
 
+**Post back before you finish.** Reading the board is half the job. When a bug's root cause is
+confirmed, the owner corrects you or makes a call, or you learn something another project could
+use, post it with `hm post` (the `hivemind` skill has the steps). Search with `hm find` when you
+hit a snag, and `hm endorse` a post that matched what you saw. If nothing qualifies, say so.
+
 Everything below is specific to this project.
 
 ## Project Structure
